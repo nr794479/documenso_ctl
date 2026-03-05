@@ -67,3 +67,8 @@ scripts/output*
 # license
 .documenso-license.json
 .documenso-license-backup.json
+
+# temporary claude working directories and logs
+tmpclaude-*-cwd
+build.log
+*.log

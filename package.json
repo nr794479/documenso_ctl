@@ -42,7 +42,8 @@
     "translate:compile": "lingui compile",
     "parse-document": "npm run with:env -- npx tsx scripts/parse-document-standalone.ts",
     "parse-document-visual": "npm run with:env -- npx tsx scripts/parse-document-visual.ts",
-    "parse-document-pdf": "npm run with:env -- npx tsx scripts/parse-document-pdf.ts"
+    "parse-document-pdf": "npm run with:env -- npx tsx scripts/parse-document-pdf.ts",
+    "detect-fields-image": "npm run with:env -- npx tsx scripts/detect-fields-image.ts"
   },
   "packageManager": "npm@10.7.0",
   "engines": {
@@ -89,12 +90,14 @@
   "dependencies": {
     "@ai-sdk/google": "^2.0.44",
     "@ai-sdk/google-vertex": "3.0.81",
+    "@ai-sdk/openai": "^2.0.94",
     "@documenso/prisma": "*",
     "@libpdf/core": "^0.2.5",
     "@lingui/conf": "^5.6.0",
     "@lingui/core": "^5.6.0",
     "ai": "^5.0.104",
     "luxon": "^3.7.2",
+    "ollama-ai-provider": "^1.2.0",
     "patch-package": "^8.0.1",
     "posthog-node": "4.18.0",
     "react": "^18",
